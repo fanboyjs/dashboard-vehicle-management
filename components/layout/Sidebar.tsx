@@ -12,18 +12,17 @@ import {
   FileText, 
   QrCode, 
   BarChart3,
-  Package
+  Package,
+  Users
 } from 'lucide-react'
 
 const navigation = [
   { name: 'Dashboard', href: '/', icon: LayoutDashboard },
-  { name: 'My Vehicles', href: '/vehicles', icon: Car },
+  { name: 'Users', href: '/users', icon: Users },
+  { name: 'All Vehicles', href: '/vehicles', icon: Car },
   { name: 'Maintenance', href: '/maintenance', icon: Wrench },
-  { name: 'Service History', href: '/history', icon: History },
-  { name: 'Parts', href: '/parts', icon: Package },
   { name: 'Tax & Documents', href: '/documents', icon: FileText },
   { name: 'QR Codes', href: '/qr-codes', icon: QrCode },
-  { name: 'Reports', href: '/reports', icon: BarChart3 },
   { name: 'Settings', href: '/settings', icon: Settings },
 ]
 

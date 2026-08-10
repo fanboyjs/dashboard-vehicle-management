@@ -110,3 +110,43 @@ export const mockMaintenanceChartData = [
   { name: 'Jun', total: 0, parts: 0, labor: 0 },
   { name: 'Jul', total: 230000, parts: 130000, labor: 100000 },
 ];
+
+export interface User {
+  id: string;
+  name: string;
+  email: string;
+  phone: string;
+  status: 'Active' | 'Inactive';
+  role: 'Admin' | 'User';
+  joinDate: string;
+}
+
+export const mockUsers: User[] = [
+  {
+    id: 'u1',
+    name: 'Rio de Janeiro',
+    email: 'rio@example.com',
+    phone: '+62 812-3456-7890',
+    status: 'Active',
+    role: 'User',
+    joinDate: '2025-01-15'
+  },
+  {
+    id: 'u2',
+    name: 'Admin System',
+    email: 'admin@motosync.com',
+    phone: '+62 800-0000-0000',
+    status: 'Active',
+    role: 'Admin',
+    joinDate: '2025-01-01'
+  },
+  {
+    id: 'u3',
+    name: 'Budi Santoso',
+    email: 'budi.s@example.com',
+    phone: '+62 813-9876-5432',
+    status: 'Inactive',
+    role: 'User',
+    joinDate: '2026-03-22'
+  }
+];
